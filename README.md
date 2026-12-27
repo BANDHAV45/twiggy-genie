@@ -161,3 +161,25 @@ evals/            Evaluation reports
 ## Limitations and next steps
 
 This is a challenge prototype with simulated commerce, a fixed catalogue, and in-process conversation/approval state. It is not a real restaurant or payment integration. Explicit checkout approval, durable orders and allergen filtering are prioritized over speculative recommendations. High-value live checkout, ambiguous discovery wording, automated review accuracy, durable chat history, production rate limiting and cloud verification remain areas to improve. Availability and delivery estimates are synthetic and not guarantees. Do not use this demo as a substitute for confirming ingredients with the restaurant.
+
+## Live Deployment
+
+- Application: https://twiggy-genie-2m7w.onrender.com/genie/
+- API: https://twiggy-genie-2m7w.onrender.com/docs
+- MCP: https://twiggy-genie-2m7w.onrender.com/mcp
+- Test access: Select Try demo; no pre-existing account is required.
+- Final verification: 771 backend tests passed, 5 frontend tests passed.
+- Public checkout and PostgreSQL order persistence verified.
+- Known limitations: free-instance cold starts and incomplete high-value live checkout evaluation.
+
+## AI Usage Log
+
+ChatGPT assisted with system design, implementation, test generation,
+debugging, frontend development, documentation and deployment configuration.
+I integrated the changes, executed regression and live integration tests,
+diagnosed failures using logs, deployed the application, and verified
+public checkout and PostgreSQL persistence.
+
+Gemini provides runtime natural-language reasoning and function calling.
+Deterministic application logic validates tool arguments, enforces
+restrictions and controls checkout approvals.
